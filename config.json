@@ -72,6 +72,7 @@
     "wwzy": {
       "api": "https://wwzy.tv/api.php/provide/vod",
       "name": "旺旺短剧"
+    },
     "bwzy": {
       "api": "https://api.bwzyz.com/api.php/provide/vod",
       "name": "百万资源"
